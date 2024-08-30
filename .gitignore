@@ -18,4 +18,5 @@ src/runs/detect/train/events.out.tfevents.*
 .DS_Store
 
 #Ignore large file (for now)
-results/logs/unet_model/unet_model_100epoch.h5/Users/akb/Desktop/DS/BIA/Projects/coconut-vision-ai/results/metrics/logs/weights/unet_model/unet_model_100epoch.h5
+models/Mask_RCNN/
+results/metrics/logs/weights/unet_model/
