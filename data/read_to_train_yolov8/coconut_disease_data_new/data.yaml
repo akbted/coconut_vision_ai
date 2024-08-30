@@ -1,0 +1,6 @@
+train: "/Users/akb/Desktop/DS/BIA/Projects/coconut-vision-ai/data/read_to_train_yolov8/coconut_disease_data_new/train/images"
+val: "/Users/akb/Desktop/DS/BIA/Projects/coconut-vision-ai/data/read_to_train_yolov8/coconut_disease_data_new/valid/images"
+test: "/Users/akb/Desktop/DS/BIA/Projects/coconut-vision-ai/data/read_to_train_yolov8/coconut_disease_data_new/test"
+
+nc: 1
+names: ['disease-ENPi']

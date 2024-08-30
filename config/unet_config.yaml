@@ -1,0 +1,26 @@
+model:
+  name: "Unet"
+  backbone: "resnet34"
+  encoder_weights: "imagenet"
+  input_shape: [256, 256, 3]
+  classes: 1
+  activation: "sigmoid"
+
+training:
+  epochs: 100
+  batch_size: 6
+  optimizer: "adam"
+  loss: "bce_jaccard_loss"
+  metrics: ["accuracy", "iou_score"]
+
+data:
+  train_images_dir: "/Users/akb/Desktop/DS/BIA/Projects/coconut-vision-ai/data/ready_to_train_unet/train/images"
+  train_masks_dir: "/Users/akb/Desktop/DS/BIA/Projects/coconut-vision-ai/data/ready_to_train_unet/train/masks"
+  val_images_dir: "/Users/akb/Desktop/DS/BIA/Projects/coconut-vision-ai/data/ready_to_train_unet/valid/images"
+  val_masks_dir: "/Users/akb/Desktop/DS/BIA/Projects/coconut-vision-ai/data/ready_to_train_unet/valid/masks"
+  input_shape: [256, 256]
+  batch_size: 6
+
+save:
+  directory: "/Users/akb/Desktop/DS/BIA/Projects/coconut-vision-ai/results/logs/unet_model"
+  model_name: "unet_model_100epoch.h5"

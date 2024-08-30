@@ -1,0 +1,6 @@
+names:
+- coconut
+nc: 1
+path: /Users/akb/Desktop/DS/BIA/Projects/coconut-vision-ai/data/ready_for_training
+train: /Users/akb/Desktop/DS/BIA/Projects/coconut-vision-ai/data/ready_for_training/images/train
+val: /Users/akb/Desktop/DS/BIA/Projects/coconut-vision-ai/data/ready_for_training/images/val

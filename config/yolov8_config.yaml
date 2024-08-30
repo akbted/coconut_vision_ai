@@ -1,0 +1,9 @@
+dataset_dir: "/Users/akb/Desktop/DS/BIA/Projects/coconut-vision-ai/data/ready_for_training"
+train_dir: "/Users/akb/Desktop/DS/BIA/Projects/coconut-vision-ai/data/ready_for_training/images/train"
+val_dir: "/Users/akb/Desktop/DS/BIA/Projects/coconut-vision-ai/data/ready_for_training/images/val"
+nc: 1  # number of classes
+names: ['coconut']  # class names
+weights: "yolov8s.pt"  # Pre-trained weights path (change to yolov8s.pt for YOLOv8)
+epochs: 200
+batch: 16
+imgsz: 512

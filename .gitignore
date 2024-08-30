@@ -1,0 +1,21 @@
+# Ignore node_modules directory
+node_modules/
+
+# Ignore all .log files
+*.log
+
+# Ignore VS Code settings folder
+.vscode/
+
+# Ignore build directories
+build/
+dist/
+
+# Ignore TensorBoard event files
+src/runs/detect/train/events.out.tfevents.*
+
+# Ignore OS system file
+.DS_Store
+
+#Ignore large file (for now)
+results/logs/unet_model/unet_model_100epoch.h5/Users/akb/Desktop/DS/BIA/Projects/coconut-vision-ai/results/metrics/logs/weights/unet_model/unet_model_100epoch.h5
