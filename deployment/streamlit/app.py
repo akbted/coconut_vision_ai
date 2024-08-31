@@ -36,7 +36,7 @@ yolo_model = torch.hub.load(
 )
 
 # Load U-Net model
-unet_model_path = "/Users/akb/Desktop/DS/BIA/Projects/coconut-vision-ai/results/logs/unet_model/unet_model_100epoch.h5"
+unet_model_path = "/Users/akb/Desktop/DS/BIA/Projects/coconut-vision-ai/results/metrics/logs/weights/unet_model/unet_model_100epoch.h5"
 unet_model = tf.keras.models.load_model(
     unet_model_path,
     custom_objects={
@@ -113,7 +113,7 @@ def process_batch_images(images):
 
 
 def live_detection_and_segmentation():
-    cap = cv2.VideoCapture(0)
+    cap = cv2.VideoCapture(1)
     stframe = st.empty()
     stop_button = st.button("Stop Live Detection")
     while True:
