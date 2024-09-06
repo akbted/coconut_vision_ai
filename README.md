@@ -79,6 +79,11 @@ For production deployment, consider using Streamlit Sharing or deploying to a cl
 
 # coconut-vision-ai
 
+## Project Pipeline 
+![Workflow](Project_pipeline.png)
+
+
+
 ## YOLOv5s - Result
 ![Training Results](results/metrics/logs/weights/yolov5/runs/detect/train/results.png)
 
